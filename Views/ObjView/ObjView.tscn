@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://by8356yuuok8j"]
+
+[ext_resource type="Script" path="res://Views/ObjView/ObjView.gd" id="1_rpla7"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_a37u6"]
+
+[node name="ObjView" type="Node2D" node_paths=PackedStringArray("texture_rect")]
+script = ExtResource("1_rpla7")
+texture_rect = NodePath("TextureRect")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = -1
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -16.0
+offset_right = 16.0
+grow_vertical = 0
+texture = SubResource("PlaceholderTexture2D_a37u6")
+expand_mode = 1

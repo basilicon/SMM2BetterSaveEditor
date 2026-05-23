@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://duqa13ew2htgy"]
+
+[node name="BcdFileDialog" type="FileDialog"]
+title = "Save Level"
+initial_position = 2
+size = Vector2i(444, 159)
+visible = true
+popup_window = true
+dialog_hide_on_ok = true
+mode_overrides_title = false
+access = 2
+filters = PackedStringArray("*.bcd")
+use_native_dialog = true

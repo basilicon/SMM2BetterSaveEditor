@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://dwtf78vplg6de"]
+
+[ext_resource type="Script" path="res://Views/LevelView.gd" id="1_ebyqy"]
+[ext_resource type="PackedScene" uid="uid://c863j48qjbdd8" path="res://Inspector/InspectorProfiles/LevelInspectorProfile.tscn" id="2_dkwbj"]
+[ext_resource type="PackedScene" uid="uid://c6oej02hyupcr" path="res://Views/SubworldView.tscn" id="3_jhgv1"]
+
+[node name="LevelView" type="Node2D" node_paths=PackedStringArray("overworld", "subworld")]
+script = ExtResource("1_ebyqy")
+profile = ExtResource("2_dkwbj")
+overworld = NodePath("Overworld")
+subworld = NodePath("Subworld")
+
+[node name="Overworld" parent="." instance=ExtResource("3_jhgv1")]
+is_overworld = true
+
+[node name="Subworld" parent="." instance=ExtResource("3_jhgv1")]
+position = Vector2(2.08165e-12, 500)

@@ -1,0 +1,459 @@
+[gd_scene format=3 uid="uid://q5jh7rwo75f5"]
+
+[node name="SubworldInspectorProfile" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Theme" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Theme"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Theme/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Theme/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Theme
+"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Theme/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 10
+selected = 0
+fit_to_longest_item = false
+popup/item_0/text = "overworld"
+popup/item_0/id = 0
+popup/item_1/text = "underground"
+popup/item_1/id = 1
+popup/item_2/text = "castle"
+popup/item_2/id = 2
+popup/item_3/text = "airship"
+popup/item_3/id = 3
+popup/item_4/text = "underwater"
+popup/item_4/id = 4
+popup/item_5/text = "ghost_house"
+popup/item_5/id = 5
+popup/item_6/text = "snow"
+popup/item_6/id = 6
+popup/item_7/text = "desert"
+popup/item_7/id = 7
+popup/item_8/text = "sky"
+popup/item_8/id = 8
+popup/item_9/text = "forest"
+popup/item_9/id = 9
+metadata/property_name = "theme"
+
+[node name="Autoscroll Type" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Autoscroll Type"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Autoscroll Type/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Autoscroll Type/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Autoscroll Type
+"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Autoscroll Type/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 5
+selected = 0
+fit_to_longest_item = false
+popup/item_0/text = "none"
+popup/item_0/id = 0
+popup/item_1/text = "slow"
+popup/item_1/id = 1
+popup/item_2/text = "normal"
+popup/item_2/id = 2
+popup/item_3/text = "fast"
+popup/item_3/id = 3
+popup/item_4/text = "custom"
+popup/item_4/id = 4
+metadata/property_name = "autoscrollType"
+
+[node name="Boundary Type" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Boundary Type"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Boundary Type/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Boundary Type/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Boundary Type"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Boundary Type/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 2
+selected = 0
+popup/item_0/text = "Built Above Line"
+popup/item_0/id = 0
+popup/item_1/text = "Built Below Line"
+popup/item_1/id = 1
+metadata/property_name = "boundaryType"
+
+[node name="Orientation" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Orientation"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Orientation/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Orientation/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Orientation"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Orientation/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 2
+selected = 0
+popup/item_0/text = "Horizontal"
+popup/item_0/id = 0
+popup/item_1/text = "Vertical"
+popup/item_1/id = 1
+metadata/property_name = "orientation"
+
+[node name="HSeparator" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Liquid Mode" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Liquid Mode"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Liquid Mode/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Liquid Mode/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Liquid Mode"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Liquid Mode/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 3
+selected = 0
+fit_to_longest_item = false
+popup/item_0/text = "Static"
+popup/item_0/id = 0
+popup/item_1/text = "Rising / Falling"
+popup/item_1/id = 1
+popup/item_2/text = "Rising & Falling"
+popup/item_2/id = 2
+metadata/property_name = "liquidMode"
+
+[node name="Liquid Speed" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Liquid Speed"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Liquid Speed/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Liquid Speed/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Liquid Speed"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Liquid Speed/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 4
+selected = 0
+fit_to_longest_item = false
+popup/item_0/text = "x0"
+popup/item_0/id = 0
+popup/item_1/text = "x1"
+popup/item_1/id = 1
+popup/item_2/text = "x2"
+popup/item_2/id = 2
+popup/item_3/text = "x3"
+popup/item_3/id = 3
+metadata/property_name = "liquidSpeed"
+
+[node name="Liquid Start Height" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Liquid Start Height"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Liquid Start Height/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Liquid Start Height/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Liquid Start Height"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Liquid Start Height/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 255.0
+rounded = true
+metadata/property_name = "liquidStartHeight"
+
+[node name="Liquid End Height" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Liquid End Height"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Liquid End Height/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Liquid End Height/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Liquid End Height"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Liquid End Height/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 255.0
+rounded = true
+metadata/property_name = "liquidEndHeight"
+
+[node name="HSeparator2" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Boundary Right" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Boundary Right"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Boundary Right/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Boundary Right/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Boundary Right"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Boundary Right/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+rounded = true
+metadata/property_name = "boundaryRight"
+
+[node name="Boundary Left" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Boundary Left"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Boundary Left/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Boundary Left/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Boundary Left"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Boundary Left/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+rounded = true
+metadata/property_name = "boundaryLeft"
+
+[node name="Boundary Top" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Boundary Top"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Boundary Top/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Boundary Top/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Boundary Top"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Boundary Top/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+rounded = true
+metadata/property_name = "boundaryTop"
+
+[node name="Boundary Bottom" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Boundary Bottom"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Boundary Bottom/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Boundary Bottom/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Boundary Bottom"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Boundary Bottom/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+rounded = true
+metadata/property_name = "boundaryBottom"
+
+[node name="HSeparator3" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Unknown Flag" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Unknown Flag"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Unknown Flag/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Unknown Flag/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unknown Flag"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Unknown Flag/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+rounded = true
+metadata/property_name = "unknownFlag"
+
+[node name="Unknown 1" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Unknown 1"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Unknown 1/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Unknown 1/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unknown 1"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Unknown 1/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+rounded = true
+metadata/property_name = "unknown1"

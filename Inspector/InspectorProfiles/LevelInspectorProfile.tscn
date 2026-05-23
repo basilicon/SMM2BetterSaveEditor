@@ -1,0 +1,689 @@
+[gd_scene load_steps=2 format=3 uid="uid://c863j48qjbdd8"]
+
+[ext_resource type="Script" path="res://Views/ClearConditionOptionButton.gd" id="1_mr7tn"]
+
+[node name="LevelInspectorProfile" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StartY" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="StartY"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="StartY/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="StartY/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Start Y"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="StartY/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 255.0
+metadata/property_name = "startY"
+
+[node name="GoalY" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="GoalY"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GoalY/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="GoalY/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Goal Y"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="GoalY/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 255.0
+metadata/property_name = "goalY"
+
+[node name="GoalX" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="GoalX"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GoalX/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="GoalX/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Goal X"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="GoalX/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -32768.0
+max_value = 32767.0
+metadata/property_name = "goalX"
+
+[node name="Timer" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Timer"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Timer/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Timer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Timer"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Timer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -32768.0
+max_value = 32767.0
+metadata/property_name = "timer"
+
+[node name="HSeparator" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Year" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Year"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Year/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Year/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Year"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Year/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -32768.0
+max_value = 32767.0
+metadata/property_name = "year"
+
+[node name="Month" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Month"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Month/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Month/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Month"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Month/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -128.0
+max_value = 127.0
+metadata/property_name = "month"
+
+[node name="Day" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Day"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Day/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Day/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Day"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Day/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -128.0
+max_value = 127.0
+metadata/property_name = "day"
+
+[node name="Hour" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Hour"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Hour/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Hour/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Hour"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Hour/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -128.0
+max_value = 127.0
+metadata/property_name = "hour"
+
+[node name="HSeparator2" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Autoscroll Speed" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Autoscroll Speed"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Autoscroll Speed/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Autoscroll Speed/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Autoscroll Speed
+"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Autoscroll Speed/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 3
+selected = 0
+popup/item_0/text = "x1"
+popup/item_0/id = 0
+popup/item_1/text = "x2"
+popup/item_1/id = 1
+popup/item_2/text = "x3"
+popup/item_2/id = 2
+metadata/property_name = "autoscrollSpeed"
+
+[node name="Clear Condition Category" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Clear Condition Category"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Clear Condition Category/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Clear Condition Category/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear Condition Category
+"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Clear Condition Category/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 4
+selected = 0
+popup/item_0/text = "None"
+popup/item_0/id = 0
+popup/item_1/text = "Parts"
+popup/item_1/id = 1
+popup/item_2/text = "Status"
+popup/item_2/id = 2
+popup/item_3/text = "Actions"
+popup/item_3/id = 3
+metadata/property_name = "clearConditionCategory"
+
+[node name="Clear Condition" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Clear Condition"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Clear Condition/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Clear Condition/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear Condition
+"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Clear Condition/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.5
+text_overrun_behavior = 3
+fit_to_longest_item = false
+script = ExtResource("1_mr7tn")
+metadata/property_name = "clearCondition"
+
+[node name="Clear Condition Magnitude" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Clear Condition Magnitude"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Clear Condition Magnitude/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Clear Condition Magnitude/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear Condition Magnitude
+"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Clear Condition Magnitude/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -32768.0
+max_value = 32767.0
+metadata/property_name = "clearConditionMagnitude"
+
+[node name="Game Version" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Game Version"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Game Version/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Game Version/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Game Version
+"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Game Version/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 7
+selected = 0
+popup/item_0/text = "v1.0.0"
+popup/item_0/id = 0
+popup/item_1/text = "v1.0.1"
+popup/item_1/id = 1
+popup/item_2/text = "v1.1.0"
+popup/item_2/id = 2
+popup/item_3/text = "v2.0.0"
+popup/item_3/id = 3
+popup/item_4/text = "v3.0.0"
+popup/item_4/id = 4
+popup/item_5/text = "v3.0.1"
+popup/item_5/id = 5
+popup/item_6/text = "unknown"
+popup/item_6/id = 33
+metadata/property_name = "gameVersion"
+
+[node name="Game Style" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Game Style"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Game Style/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Game Style/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Game Style
+"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="OptionButton" parent="Game Style/MarginContainer/HBoxContainer"]
+layout_mode = 2
+item_count = 5
+selected = 0
+popup/item_0/text = "SMB1"
+popup/item_0/id = 12621
+popup/item_1/text = "SMB3"
+popup/item_1/id = 13133
+popup/item_2/text = "SMW"
+popup/item_2/id = 22349
+popup/item_3/text = "NSMBW"
+popup/item_3/id = 21847
+popup/item_4/text = "SM3DW"
+popup/item_4/id = 22323
+metadata/property_name = "gameStyle"
+
+[node name="HSeparator3" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Level Name" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Level Name"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Level Name/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Level Name/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Level Name"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="LineEdit" type="LineEdit" parent="Level Name/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.5
+max_length = 66
+metadata/property_name = "levelName"
+
+[node name="Level Description" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Level Description"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="VBoxContainer" parent="Level Description/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Level Description/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Level Description"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="TextEdit" type="TextEdit" parent="Level Description/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(2.08165e-12, 150)
+layout_mode = 2
+size_flags_horizontal = 3
+tooltip_text = "Course description: max 202 characters."
+wrap_mode = 1
+metadata/property_name = "levelDescription"
+
+[node name="Clear Attempts" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Clear Attempts"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Clear Attempts/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Clear Attempts/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear Attempts"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Clear Attempts/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+metadata/property_name = "clearAttempts"
+
+[node name="Clear Time" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Clear Time"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Clear Time/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Clear Time/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Clear Time"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Clear Time/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+metadata/property_name = "clearTime"
+
+[node name="HSeparator4" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="Unknown Game Version" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Unknown Game Version"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Unknown Game Version/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Unknown Game Version/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unknown Game Version"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Unknown Game Version/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+metadata/property_name = "unknownGameVersion"
+
+[node name="Unknown Management Flags" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Unknown Management Flags"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Unknown Management Flags/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Unknown Management Flags/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unknown Management Flags"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="Unknown Management Flags/MarginContainer/HBoxContainer"]
+layout_mode = 2
+min_value = -2.14748e+09
+max_value = 2.14748e+09
+metadata/property_name = "unknownManagementFlags"
+
+[node name="UNK Creation ID" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UNK Creation ID"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UNK Creation ID/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UNK Creation ID/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unknown Creation ID"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="UNK Creation ID/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(150, 2.08165e-12)
+layout_mode = 2
+max_value = 4.29497e+09
+metadata/property_name = "unknownCreationId"
+
+[node name="UNK Upload ID" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UNK Upload ID"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UNK Upload ID/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UNK Upload ID/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unknown Upload ID"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="UNK Upload ID/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 9.22337e+18
+metadata/property_name = "unknownUploadId"
+
+[node name="UNK2" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="UNK2"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UNK2/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="UNK2/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Unknown 2"
+justification_flags = 35
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="SpinBox" type="SpinBox" parent="UNK2/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 255.0
+metadata/property_name = "unknown2"

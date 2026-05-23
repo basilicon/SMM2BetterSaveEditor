@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3 uid="uid://od5vd2koq3pg"]
+
+[ext_resource type="Script" path="res://Inspector/Inspector.gd" id="1_5bvx8"]
+
+[node name="Inspector" type="HSplitContainer" node_paths=PackedStringArray("profile_container")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_5bvx8")
+profile_container = NodePath("ScrollContainer/MarginContainer")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+mouse_filter = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
