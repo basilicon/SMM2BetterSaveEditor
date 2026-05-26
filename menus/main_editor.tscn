@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=3 uid="uid://d0phohw3lng2x"]
 
-[ext_resource type="Script" path="res://menus/main_editor.gd" id="1_hddje"]
+[ext_resource type="Script" uid="uid://dsho52lsclwbc" path="res://menus/main_editor.gd" id="1_hddje"]
 [ext_resource type="PackedScene" uid="uid://od5vd2koq3pg" path="res://Inspector/Inspector.tscn" id="1_rjosm"]
 [ext_resource type="PackedScene" uid="uid://duqa13ew2htgy" path="res://menus/BCDFileDialog.tscn" id="2_60br8"]
 [ext_resource type="PackedScene" uid="uid://dwtf78vplg6de" path="res://Views/LevelView.tscn" id="3_fog2b"]
@@ -31,14 +31,7 @@ action_mode = 0
 [node name="LevelView" parent="." instance=ExtResource("3_fog2b")]
 
 [node name="Inspector" parent="." instance=ExtResource("1_rjosm")]
-layout_mode = 2
-anchors_preset = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_left = 10.0
-offset_top = 10.0
-offset_right = 1142.0
-offset_bottom = 638.0
+layout_mode = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
 layout_mode = 1
