@@ -1,9 +1,13 @@
-[gd_scene load_steps=5 format=3 uid="uid://d0phohw3lng2x"]
+[gd_scene load_steps=7 format=3 uid="uid://d0phohw3lng2x"]
 
 [ext_resource type="Script" uid="uid://dsho52lsclwbc" path="res://menus/main_editor.gd" id="1_hddje"]
 [ext_resource type="PackedScene" uid="uid://od5vd2koq3pg" path="res://Inspector/Inspector.tscn" id="1_rjosm"]
 [ext_resource type="PackedScene" uid="uid://duqa13ew2htgy" path="res://menus/BCDFileDialog.tscn" id="2_60br8"]
 [ext_resource type="PackedScene" uid="uid://dwtf78vplg6de" path="res://Views/LevelView.tscn" id="3_fog2b"]
+[ext_resource type="PackedScene" uid="uid://dmc4p8v2l5y5x" path="res://menus/Toolbar.tscn" id="4_toolb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_menubar"]
+bg_color = Color(0.12, 0.12, 0.12, 1)
 
 [node name="MainEditor" type="Control" node_paths=PackedStringArray("level_view")]
 layout_mode = 3
@@ -14,57 +18,77 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_hddje")
 bcd_file_dialog = ExtResource("2_60br8")
-level_view = NodePath("LevelView")
+level_view = NodePath("VBoxContainer/MainWorkspace/RightSplit/WorkspaceArea/Viewport/LevelView")
 
-[node name="LevelMouseHitbox" type="Button" parent="."]
-self_modulate = Color(1, 1, 1, 0)
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_right = 8.0
-offset_bottom = 8.0
-grow_horizontal = 2
-grow_vertical = 2
-action_mode = 0
-
-[node name="LevelView" parent="." instance=ExtResource("3_fog2b")]
-
-[node name="Inspector" parent="." instance=ExtResource("1_rjosm")]
-layout_mode = 1
-
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="TopMenuBar" type="PanelContainer" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_menubar")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/TopMenuBar"]
+layout_mode = 2
 theme_override_constants/margin_left = 10
-theme_override_constants/margin_top = 10
+theme_override_constants/margin_top = 5
 theme_override_constants/margin_right = 10
-theme_override_constants/margin_bottom = 10
+theme_override_constants/margin_bottom = 5
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer"]
-custom_minimum_size = Vector2(2.08165e-12, 50)
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/TopMenuBar/MarginContainer"]
 layout_mode = 2
-size_flags_vertical = 0
-mouse_filter = 2
-theme_override_constants/separation = 20
+theme_override_constants/separation = 10
 
-[node name="Load" type="Button" parent="MarginContainer/HBoxContainer"]
-custom_minimum_size = Vector2(75, 2.08165e-12)
+[node name="Load" type="Button" parent="VBoxContainer/TopMenuBar/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
 text = "Load"
 
-[node name="Export" type="Button" parent="MarginContainer/HBoxContainer"]
-custom_minimum_size = Vector2(100, 2.08165e-12)
+[node name="Export" type="Button" parent="VBoxContainer/TopMenuBar/MarginContainer/HBoxContainer"]
+custom_minimum_size = Vector2(75, 0)
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
 text = "Export"
 
-[connection signal="pressed" from="LevelMouseHitbox" to="." method="_on_level_mouse_hitbox_pressed"]
-[connection signal="pressed" from="MarginContainer/HBoxContainer/Load" to="." method="_on_load_pressed"]
-[connection signal="pressed" from="MarginContainer/HBoxContainer/Export" to="." method="_on_export_pressed"]
+[node name="MainWorkspace" type="HSplitContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="LeftDock" type="PanelContainer" parent="VBoxContainer/MainWorkspace"]
+layout_mode = 2
+
+[node name="Toolbar" parent="VBoxContainer/MainWorkspace/LeftDock" instance=ExtResource("4_toolb")]
+layout_mode = 2
+
+[node name="RightSplit" type="HSplitContainer" parent="VBoxContainer/MainWorkspace"]
+layout_mode = 2
+
+[node name="WorkspaceArea" type="SubViewportContainer" parent="VBoxContainer/MainWorkspace/RightSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+stretch = true
+
+[node name="Viewport" type="SubViewport" parent="VBoxContainer/MainWorkspace/RightSplit/WorkspaceArea"]
+handle_input_locally = false
+size = Vector2i(2, 2)
+render_target_update_mode = 4
+
+[node name="LevelView" parent="VBoxContainer/MainWorkspace/RightSplit/WorkspaceArea/Viewport" instance=ExtResource("3_fog2b")]
+
+[node name="RightDock" type="PanelContainer" parent="VBoxContainer/MainWorkspace/RightSplit"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="TabContainer" type="TabContainer" parent="VBoxContainer/MainWorkspace/RightSplit/RightDock"]
+layout_mode = 2
+
+[node name="Inspector" parent="VBoxContainer/MainWorkspace/RightSplit/RightDock/TabContainer" instance=ExtResource("1_rjosm")]
+layout_mode = 2
+
+[connection signal="pressed" from="VBoxContainer/TopMenuBar/MarginContainer/HBoxContainer/Load" to="." method="_on_load_pressed"]
+[connection signal="pressed" from="VBoxContainer/TopMenuBar/MarginContainer/HBoxContainer/Export" to="." method="_on_export_pressed"]

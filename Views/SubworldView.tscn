@@ -1,30 +1,33 @@
-[gd_scene load_steps=5 format=3 uid="uid://c6oej02hyupcr"]
+[gd_scene format=3 uid="uid://c6oej02hyupcr"]
 
-[ext_resource type="Script" path="res://Views/SubworldView.gd" id="1_ivywu"]
+[ext_resource type="Script" uid="uid://j7ondelcaepw" path="res://Views/SubworldView.gd" id="1_ivywu"]
 [ext_resource type="PackedScene" uid="uid://q5jh7rwo75f5" path="res://Inspector/InspectorProfiles/SubworldInspectorProfile.tscn" id="2_qk2xv"]
 [ext_resource type="TileSet" uid="uid://b1ii2q12b87lr" path="res://tilesets/ground/smb1_overworld.tres" id="2_s7you"]
 [ext_resource type="PackedScene" uid="uid://by8356yuuok8j" path="res://Views/ObjView/ObjView.tscn" id="3_edwuv"]
 
-[node name="SublevelView" type="Node2D" node_paths=PackedStringArray("ground_tilemap", "mouse_hitbox", "object_holder", "bg_colrect")]
+[node name="SublevelView" type="Node2D" unique_id=297029056 node_paths=PackedStringArray("ground_tilemap", "mouse_hitbox", "object_holder", "settings_button")]
 script = ExtResource("1_ivywu")
 subworld_inspector_profile = ExtResource("2_qk2xv")
 obj_view = ExtResource("3_edwuv")
 ground_tilemap = NodePath("GroundTileMap")
 mouse_hitbox = NodePath("MouseHitbox")
 object_holder = NodePath("Objects")
-bg_colrect = NodePath("")
+settings_button = NodePath("SettingsButton")
 
-[node name="GroundTileMap" type="TileMap" parent="."]
+[node name="GroundTileMap" type="TileMap" parent="." unique_id=331597143]
 tile_set = ExtResource("2_s7you")
 format = 2
 
-[node name="Objects" type="Node2D" parent="."]
-
-[node name="MouseHitbox" type="Button" parent="."]
+[node name="MouseHitbox" type="Button" parent="." unique_id=246238118]
 self_modulate = Color(1, 1, 1, 0)
 offset_right = 40.0
 offset_bottom = 40.0
 action_mode = 0
 flat = true
 
-[connection signal="pressed" from="MouseHitbox" to="." method="_on_mouse_hitbox_pressed"]
+[node name="Objects" type="Node2D" parent="." unique_id=76132673]
+
+[node name="SettingsButton" type="Button" parent="." unique_id=669040873]
+offset_right = 160.0
+offset_bottom = 31.0
+text = "Subworld Settings"

@@ -1,0 +1,172 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmc4p8v2l5y5x"]
+
+[ext_resource type="Script" path="res://menus/Toolbar.gd" id="1_toolb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glass"]
+bg_color = Color(0.1, 0.1, 0.15, 0.75)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 0.15)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0, 0, 0, 0.25)
+shadow_size = 6
+shadow_offset = Vector2(2.08165e-12, 4)
+
+[node name="Toolbar" type="PanelContainer" node_paths=PackedStringArray("select_btn", "draw_ground_btn", "erase_ground_btn", "place_obj_btn", "erase_obj_btn", "grid_snap_check", "obj_select_dropdown")]
+custom_minimum_size = Vector2(160, 50)
+offset_right = 650.0
+offset_bottom = 50.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_glass")
+script = ExtResource("1_toolb")
+select_btn = NodePath("MarginContainer/VBoxContainer/SelectBtn")
+draw_ground_btn = NodePath("MarginContainer/VBoxContainer/DrawGroundBtn")
+erase_ground_btn = NodePath("MarginContainer/VBoxContainer/EraseGroundBtn")
+place_obj_btn = NodePath("MarginContainer/VBoxContainer/PlaceObjBtn")
+erase_obj_btn = NodePath("MarginContainer/VBoxContainer/EraseObjBtn")
+grid_snap_check = NodePath("MarginContainer/VBoxContainer/GridSnapCheck")
+obj_select_dropdown = NodePath("MarginContainer/VBoxContainer/ObjSelectDropdown")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SelectBtn" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(100, 36)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+pivot_offset = Vector2(50, 18)
+toggle_mode = true
+text = "Select / Edit"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="DrawGroundBtn" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+pivot_offset = Vector2(55, 18)
+toggle_mode = true
+text = "Place Ground"
+
+[node name="EraseGroundBtn" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+pivot_offset = Vector2(55, 18)
+toggle_mode = true
+text = "Erase Ground"
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="PlaceObjBtn" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+pivot_offset = Vector2(55, 18)
+toggle_mode = true
+text = "Place Object"
+
+[node name="EraseObjBtn" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(110, 36)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+pivot_offset = Vector2(55, 18)
+toggle_mode = true
+text = "Erase Object"
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="GridSnapCheck" type="CheckBox" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+pivot_offset = Vector2(50, 18)
+text = "Grid Snap"
+
+[node name="ObjSelectDropdown" type="OptionButton" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(140, 36)
+layout_mode = 2
+size_flags_vertical = 4
+fit_to_longest_item = false
+item_count = 30
+selected = 0
+popup/item_0/text = "Goomba"
+popup/item_0/id = 0
+popup/item_1/text = "Koopa"
+popup/item_1/id = 1
+popup/item_2/text = "PiranhaPlant"
+popup/item_2/id = 2
+popup/item_3/text = "HammerBro"
+popup/item_3/id = 3
+popup/item_4/text = "Block"
+popup/item_4/id = 4
+popup/item_5/text = "QuestionBlock"
+popup/item_5/id = 5
+popup/item_6/text = "HardBlock"
+popup/item_6/id = 6
+popup/item_7/text = "Ground"
+popup/item_7/id = 7
+popup/item_8/text = "Coin"
+popup/item_8/id = 8
+popup/item_9/text = "Pipe"
+popup/item_9/id = 9
+popup/item_10/text = "Spring"
+popup/item_10/id = 10
+popup/item_11/text = "Lift"
+popup/item_11/id = 11
+popup/item_12/text = "Thwomp"
+popup/item_12/id = 12
+popup/item_13/text = "Blaster"
+popup/item_13/id = 13
+popup/item_14/text = "MushroomPlatform"
+popup/item_14/id = 14
+popup/item_15/text = "BobOmb"
+popup/item_15/id = 15
+popup/item_16/text = "SemisolidPlatform"
+popup/item_16/id = 16
+popup/item_17/text = "Bridge"
+popup/item_17/id = 17
+popup/item_18/text = "PSwitch"
+popup/item_18/id = 18
+popup/item_19/text = "Pow"
+popup/item_19/id = 19
+popup/item_20/text = "Mushroom"
+popup/item_20/id = 20
+popup/item_21/text = "DonutBlock"
+popup/item_21/id = 21
+popup/item_22/text = "Cloud"
+popup/item_22/id = 22
+popup/item_23/text = "NoteBlock"
+popup/item_23/id = 23
+popup/item_24/text = "Spiny"
+popup/item_24/id = 25
+popup/item_25/text = "BuzzyBeetle"
+popup/item_25/id = 28
+popup/item_26/text = "DryBones"
+popup/item_26/id = 46
+popup/item_27/text = "Muncher"
+popup/item_27/id = 57
+popup/item_28/text = "Bowser"
+popup/item_28/id = 62
+popup/item_29/text = "Player"
+popup/item_29/id = 69

@@ -1,17 +1,27 @@
-[gd_scene load_steps=4 format=3 uid="uid://dwtf78vplg6de"]
+[gd_scene format=3 uid="uid://dwtf78vplg6de"]
 
-[ext_resource type="Script" path="res://Views/LevelView.gd" id="1_ebyqy"]
+[ext_resource type="Script" uid="uid://dw88aidk6l400" path="res://Views/LevelView.gd" id="1_ebyqy"]
 [ext_resource type="PackedScene" uid="uid://c863j48qjbdd8" path="res://Inspector/InspectorProfiles/LevelInspectorProfile.tscn" id="2_dkwbj"]
 [ext_resource type="PackedScene" uid="uid://c6oej02hyupcr" path="res://Views/SubworldView.tscn" id="3_jhgv1"]
 
-[node name="LevelView" type="Node2D" node_paths=PackedStringArray("overworld", "subworld")]
+[node name="LevelView" type="Node2D" unique_id=1098129258 node_paths=PackedStringArray("overworld", "subworld", "settings_button")]
 script = ExtResource("1_ebyqy")
 profile = ExtResource("2_dkwbj")
 overworld = NodePath("Overworld")
 subworld = NodePath("Subworld")
+settings_button = NodePath("SettingsButton")
 
-[node name="Overworld" parent="." instance=ExtResource("3_jhgv1")]
+[node name="Overworld" parent="." unique_id=1408856695 instance=ExtResource("3_jhgv1")]
 is_overworld = true
 
-[node name="Subworld" parent="." instance=ExtResource("3_jhgv1")]
+[node name="Subworld" parent="." unique_id=1265266156 instance=ExtResource("3_jhgv1")]
 position = Vector2(2.08165e-12, 500)
+
+[node name="SettingsButton" type="Button" parent="." unique_id=364184802]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -31.0
+offset_right = 115.0
+grow_vertical = 0
+text = "Level Settings"

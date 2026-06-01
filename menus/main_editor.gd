@@ -61,6 +61,3 @@ func _on_load_file(file_path : String) -> void:
 	level.LoadFromStream(input_stream)
 	level_view.load_level(level)
 	level_view.load_inspector_profile()
-
-func _on_level_mouse_hitbox_pressed():
-	level_view.load_inspector_profile()

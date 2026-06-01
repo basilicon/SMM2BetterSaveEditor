@@ -1,5 +1,5 @@
 class_name Inspector
-extends HSplitContainer
+extends ScrollContainer
 
 # --- exports ---
 @export_subgroup("Node Linkers")
@@ -61,4 +61,8 @@ func _update_profile() -> void:
 			printerr("ERROR: Failed to find valid Inspector type for item %s" % child.name)
 
 func _make_update_property_callable(prop_name : String) -> Callable:
-	return func(x): _target_object.set(prop_name, x)
+	return func(x):
+		_target_object.set(prop_name, x)
+		if Global.selected_obj_view != null and is_instance_valid(Global.selected_obj_view):
+			if Global.selected_obj_view.obj_res == _target_object:
+				Global.selected_obj_view.update()

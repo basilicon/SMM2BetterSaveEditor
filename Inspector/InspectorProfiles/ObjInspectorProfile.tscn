@@ -1,0 +1,360 @@
+[gd_scene load_steps=2 format=3 uid="uid://c7v2k8j3l5o5x"]
+
+[ext_resource type="Script" path="res://Inspector/InspectorProfiles/ObjInspectorProfile.gd" id="1_objprof"]
+
+[node name="ObjInspectorProfile" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_objprof")
+
+[node name="ID" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="ID"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ID/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="ID/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Object ID"
+clip_text = true
+
+[node name="SpinBox" type="OptionButton" parent="ID/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.5
+item_count = 30
+selected = 0
+popup/item_0/text = "Goomba"
+popup/item_0/id = 0
+popup/item_1/text = "Koopa"
+popup/item_1/id = 1
+popup/item_2/text = "PiranhaPlant"
+popup/item_2/id = 2
+popup/item_3/text = "HammerBro"
+popup/item_3/id = 3
+popup/item_4/text = "Block"
+popup/item_4/id = 4
+popup/item_5/text = "QuestionBlock"
+popup/item_5/id = 5
+popup/item_6/text = "HardBlock"
+popup/item_6/id = 6
+popup/item_7/text = "Ground"
+popup/item_7/id = 7
+popup/item_8/text = "Coin"
+popup/item_8/id = 8
+popup/item_9/text = "Pipe"
+popup/item_9/id = 9
+popup/item_10/text = "Spring"
+popup/item_10/id = 10
+popup/item_11/text = "Lift"
+popup/item_11/id = 11
+popup/item_12/text = "Thwomp"
+popup/item_12/id = 12
+popup/item_13/text = "Blaster"
+popup/item_13/id = 13
+popup/item_14/text = "MushroomPlatform"
+popup/item_14/id = 14
+popup/item_15/text = "BobOmb"
+popup/item_15/id = 15
+popup/item_16/text = "SemisolidPlatform"
+popup/item_16/id = 16
+popup/item_17/text = "Bridge"
+popup/item_17/id = 17
+popup/item_18/text = "PSwitch"
+popup/item_18/id = 18
+popup/item_19/text = "Pow"
+popup/item_19/id = 19
+popup/item_20/text = "Mushroom"
+popup/item_20/id = 20
+popup/item_21/text = "DonutBlock"
+popup/item_21/id = 21
+popup/item_22/text = "Cloud"
+popup/item_22/id = 22
+popup/item_23/text = "NoteBlock"
+popup/item_23/id = 23
+popup/item_24/text = "Spiny"
+popup/item_24/id = 25
+popup/item_25/text = "BuzzyBeetle"
+popup/item_25/id = 28
+popup/item_26/text = "DryBones"
+popup/item_26/id = 46
+popup/item_27/text = "Muncher"
+popup/item_27/id = 57
+popup/item_28/text = "Bowser"
+popup/item_28/id = 62
+popup/item_29/text = "Player"
+popup/item_29/id = 69
+metadata/property_name = "id"
+
+[node name="X" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="X"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="X/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="X/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Position X"
+clip_text = true
+
+[node name="SpinBox" type="SpinBox" parent="X/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 100000.0
+rounded = true
+metadata/property_name = "x"
+
+[node name="Y" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Y"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Y/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Y/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Position Y"
+clip_text = true
+
+[node name="SpinBox" type="SpinBox" parent="Y/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 100000.0
+rounded = true
+metadata/property_name = "y"
+
+[node name="Width" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Width"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Width/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Width/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Width"
+clip_text = true
+
+[node name="SpinBox" type="SpinBox" parent="Width/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 255.0
+rounded = true
+metadata/property_name = "width"
+
+[node name="Height" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Height"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Height/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Height/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Height"
+clip_text = true
+
+[node name="SpinBox" type="SpinBox" parent="Height/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 255.0
+rounded = true
+metadata/property_name = "height"
+
+[node name="Flag" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Flag"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Flag/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Flag/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Flag"
+clip_text = true
+
+[node name="SpinBox" type="SpinBox" parent="Flag/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 4.29497e+09
+rounded = true
+metadata/property_name = "flag"
+
+[node name="CFlag" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CFlag"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CFlag/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CFlag/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Child Flag"
+clip_text = true
+
+[node name="SpinBox" type="SpinBox" parent="CFlag/MarginContainer/HBoxContainer"]
+layout_mode = 2
+max_value = 4.29497e+09
+rounded = true
+metadata/property_name = "cflag"
+
+[node name="CID" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CID"]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CID/MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CID/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Child Content ID"
+clip_text = true
+
+[node name="SpinBox" type="OptionButton" parent="CID/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.5
+item_count = 31
+selected = 30
+popup/item_0/text = "Goomba"
+popup/item_0/id = 0
+popup/item_1/text = "Koopa"
+popup/item_1/id = 1
+popup/item_2/text = "PiranhaPlant"
+popup/item_2/id = 2
+popup/item_3/text = "HammerBro"
+popup/item_3/id = 3
+popup/item_4/text = "Block"
+popup/item_4/id = 4
+popup/item_5/text = "QuestionBlock"
+popup/item_5/id = 5
+popup/item_6/text = "HardBlock"
+popup/item_6/id = 6
+popup/item_7/text = "Ground"
+popup/item_7/id = 7
+popup/item_8/text = "Coin"
+popup/item_8/id = 8
+popup/item_9/text = "Pipe"
+popup/item_9/id = 9
+popup/item_10/text = "Spring"
+popup/item_10/id = 10
+popup/item_11/text = "Lift"
+popup/item_11/id = 11
+popup/item_12/text = "Thwomp"
+popup/item_12/id = 12
+popup/item_13/text = "Blaster"
+popup/item_13/id = 13
+popup/item_14/text = "MushroomPlatform"
+popup/item_14/id = 14
+popup/item_15/text = "BobOmb"
+popup/item_15/id = 15
+popup/item_16/text = "SemisolidPlatform"
+popup/item_16/id = 16
+popup/item_17/text = "Bridge"
+popup/item_17/id = 17
+popup/item_18/text = "PSwitch"
+popup/item_18/id = 18
+popup/item_19/text = "Pow"
+popup/item_19/id = 19
+popup/item_20/text = "Mushroom"
+popup/item_20/id = 20
+popup/item_21/text = "DonutBlock"
+popup/item_21/id = 21
+popup/item_22/text = "Cloud"
+popup/item_22/id = 22
+popup/item_23/text = "NoteBlock"
+popup/item_23/id = 23
+popup/item_24/text = "Spiny"
+popup/item_24/id = 25
+popup/item_25/text = "BuzzyBeetle"
+popup/item_25/id = 28
+popup/item_26/text = "DryBones"
+popup/item_26/id = 46
+popup/item_27/text = "Muncher"
+popup/item_27/id = 57
+popup/item_28/text = "Bowser"
+popup/item_28/id = 62
+popup/item_29/text = "Player"
+popup/item_29/id = 69
+popup/item_30/text = "None"
+popup/item_30/id = 65535
+metadata/property_name = "cid"
+
+[node name="HSeparator" type="HSeparator" parent="."]
+layout_mode = 2
+
+[node name="DeleteContainer" type="PanelContainer" parent="."]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="DeleteContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="DeleteContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="DeleteButton" type="Button" parent="DeleteContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.3, 0.3, 1)
+theme_override_font_sizes/font_size = 18
+text = "Delete Object"
